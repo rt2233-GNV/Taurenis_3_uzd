@@ -18,8 +18,6 @@ namespace uzd3
             Console.WriteLine("Hipotenūzas c garums ir " + c);
             Console.WriteLine("Laukums S ir " + S);
             Console.WriteLine("Perimetrs P ir " + P);
-
-
         }
     }
 }
