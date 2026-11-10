@@ -19,6 +19,7 @@ namespace uzd3
             Console.WriteLine("Laukums S ir " + S);
             Console.WriteLine("Perimetrs P ir " + P);
 
+
         }
     }
 }
